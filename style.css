@@ -73,8 +73,8 @@
 .about-us-description {
     width: 50%;
     margin: 0 auto;
-    /* text-align: center; */
-    text-align: justify;
+    text-align: center;
+    /* text-align: justify; */
 
 }
 
